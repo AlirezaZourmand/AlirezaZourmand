@@ -87,4 +87,7 @@ Analyzing astronomical images of the open cluster Messier 29 (M29), obtained thr
 
 ## Connect with Me
 
-[LinkedIn](https://www.linkedin.com/in/alireza-zourmand-ab0a45419)
+- **Email:** [alirezaazzo.84@gmail.com](mailto:alirezaazzo.84@gmail.com)
+- **ResearchGate:** [Alireza Zourmand](https://www.researchgate.net/profile/Alireza-Zourmand-3)
+- **LinkedIn:** [Alireza Zourmand](https://www.linkedin.com/in/alireza-zourmand-ab0a45419)
+
